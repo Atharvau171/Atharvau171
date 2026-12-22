@@ -65,36 +65,9 @@ Databases & Tools
 
 🔥 Featured Projects
 
-Project
+<p align="center">   A showcase of my work, experiments and development journey. </p>
 
-Description
-
-Technology
-
-SentinelAI
-
-AI-powered cybersecurity platform
-
-AI, Cybersecurity
-
-Employee Management System
-
-Employee management application
-
-Java, Spring Boot, MySQL
-
-Ecommerce Backend
-
-E-commerce backend application
-
-Java
-
-Portfolio Website
-
-Personal developer portfolio
-
-HTML, CSS
-
+<table>   <tr>   <td width="50%">       <h3>👨‍💻 Employee Management System</h3>       <p>Employee management application with a Java backend and database integration.</p>       <p>         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />         <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />       </p>       <a href="https://github.com/Atharvau171/Employee-Management-System">🔗 Explore Repository</a>     </td>   </tr>   <tr>     <td width="50%">       <h3>🛒 Ecommerce Backend</h3>       <p>Java-based backend project exploring e-commerce application development.</p>       <p>         <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />         <img src="https://img.shields.io/badge/Backend-3776AB?style=flat-square" />       </p>       <a href="https://github.com/Atharvau171/Ecommerce-Backend">🔗 Explore Repository</a>     </td>     <td width="50%">       <h3>🌐 Portfolio Website</h3>       <p>Personal portfolio website showcasing my work and developer journey.</p>       <p>         <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />         <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />       </p>       <a href="https://github.com/Atharvau171/Portfolio-Website">🔗 Explore Repository</a>     </td>   </tr> </table>
 📊 GitHub Statistics
 
 <p align="center">
